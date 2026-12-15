@@ -1,4 +1,4 @@
-# Hi, I'm Ameera Ayesha 👋
+# Hi, I'm Ameera Ayesha 
 
 Final-year BS Computer Science student at the University of Central Punjab, Lahore (CGPA 3.8), seeking **Software Engineer Intern** and **AI/ML Intern** roles.
 
